@@ -72,6 +72,17 @@ PR ページで、タイトル、変更内容を日本語もしくは、英語�
 
 <img width="420" alt="pr-2" src="https://user-images.githubusercontent.com/6182830/155626277-dc65ee98-e834-4368-846b-71b167b69683.png">
 
+最後に、PR を送る先のリポジトリとブランチを選択します。
+
+<img width="420" alt="pr-3-1" src="https://user-images.githubusercontent.com/6182830/155627019-5809d208-9023-4d3d-98c1-9b0dece07a3c.png">
+<img width="292" alt="pr-3-2" src="https://user-images.githubusercontent.com/6182830/155627041-044f03cf-55b9-454a-96bf-96bc7f411ffe.png">
+<img width="314" alt="pr-3-3" src="https://user-images.githubusercontent.com/6182830/155627068-e8dfc7ac-2c77-4c1f-a48b-9114920b9447.png">
+<img width="420" alt="pr-3-4" src="https://user-images.githubusercontent.com/6182830/155627162-41d2d371-0b4d-4248-9609-92aab948a8dc.png">
+
+最後に、 `Create Pull Request` ボタンをクリックすると、和組 Bot リポジトリに向けた PR が作成されます。
+
+<img width="420" alt="pr-4" src="https://user-images.githubusercontent.com/6182830/155627276-dc126b72-23e9-46e7-bdef-5cd8caab0868.png">
 
 ### PR がマージされたら自分のリポジトリを更新する
 
+TODO
