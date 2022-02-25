@@ -24,3 +24,17 @@
 **参考**
 
 - 担当コメントの例: https://github.com/wagumi/community-bot/issues/2#issuecomment-1037013433
+
+***
+
+## プロジェクトの管理方法について
+
+Bot 開発自体も DAO ベースで行われており、プロジェクトは下記の方法で管理されています。
+
+| 目的 | 方法 |
+|---|---|
+| プロジェクトの粒度 | 単一リポジトリ |
+| プロジェクト管理ツール | [GitHub Projects (Beta)](https://docs.github.com/ja/issues/trying-out-the-new-projects-experience/about-projects) |
+| 課題管理 | Issue ベース （Epic, Story, Task） |
+
+プロジェクトページ: [Team Dev 開発](https://github.com/orgs/wagumi/projects/1/views/1)
