@@ -1,22 +1,37 @@
+# Welcome
 
-## Community Bot プロジェクトについて
+和組 community-bot プロジェクトの Wiki にようこそ🎉  
 
-和組 community-bot リポジトリの wiki にようこそ🎉 
+## About
+
+**和組 Bot プロジェクトについて**
+
+分散型自律組織（[DAO](https://ethereum.org/ja/dao/)）での開発を円滑にするための Bot 機能を有志のメンバーで開発しています。  
+Wiki では下記のカテゴリごとに開発プロジェクトの運営に関するナレッジを集約しています。
+
+| カテゴリページ | 説明 |
+|---|---|
+|[[Project]] | プロジェクトへの参加方法など、PJ 運営関連の情報集約ページです。 |
+|[[Development]] | 開発フローなどのナレッジを集めたページです。 |
+|[[Tools]] | 各種運営ツールの集約ページです。 |
 
 
-***
+## プロジェクト管理方法について
 
+Bot 開発自体も DAO ベースで行われており、プロジェクトは下記の方法で管理されています。
 
-### プロジェクト管理方法について
-
-和組のコミュニティで利用される Bot の開発を Issue ベースで開発しています。
-プロジェクト管理ツールは、[GitHub Projects (Beta)](https://docs.github.com/ja/issues/trying-out-the-new-projects-experience/about-projects) を利用してリポジトリ横断でプロジェクト管理をしています。
+| 目的 | 方法 |
+|---|---|
+| プロジェクトの粒度 | 単一リポジトリ |
+| プロジェクト管理ツール | [GitHub Projects (Beta)](https://docs.github.com/ja/issues/trying-out-the-new-projects-experience/about-projects) |
+| 課題管理 | Issue ベース （Epic, Story, Task） |
 
 プロジェクトページ: [Team Dev 開発](https://github.com/orgs/wagumi/projects/1/views/1)
 
 ***
 
-### 開発プロジェクトへのエントリー方法
+
+### 開発プロジェクトへの参加方法
 
 和組 Discord の Tam Dev チャンネルで不定期に開催されるプロジェクトへの参加方法をご説明します。
 
