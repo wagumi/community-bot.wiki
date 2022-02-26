@@ -3,7 +3,8 @@
 ## For Projects
 
 ### Milestone テンプレート
-マイルストーン説明テキスト用のテンプレートです。
+
+[Issue マイルストーン](https://github.com/wagumi/community-bot/milestones) 説明テキスト用のテンプレートです。
 
 ```
 # 概要
